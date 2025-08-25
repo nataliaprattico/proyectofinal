@@ -1,0 +1,92 @@
+<nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top position-relative">
+  <div class="container-fluid">
+    <!-- Marca centrada -->
+    <a class="navbar-brand position-absolute start-50 translate-middle-x" href="#">blum</a>
+
+    <!-- Botón cerrar sesión a la derecha -->
+    <div class="d-flex ms-auto">
+      <a href="/admin/login/logout" class="btn btn-sm btn-danger">
+        Cerrar sesión <i class="fa-solid fa-arrow-right-from-bracket"></i>
+      </a>
+    </div>
+  </div>
+</nav>
+
+<div class="productos-admin">
+  <!-- Saludo centrado -->
+  <div class="row mb-4 productos-header">
+    <div class="col d-flex justify-content-center align-items-center">
+      <p class="mb-0">¡Hola, {{usuario}}!</p>
+    </div>
+  </div>
+
+  <!-- Título y botón "Nuevo" -->
+  <div class="row align-items-center mb-3 productos-header">
+    <div class="col d-flex justify-content-between align-items-center">
+      <h3 class="mb-0">Listado de Productos</h3>
+      <a href="/admin/productos/agregar" class="btn btn-success">
+        <i class="fa-solid fa-plus"></i> Nuevo
+      </a>
+    </div>
+  </div>
+
+  <!-- Campo de búsqueda -->
+  <div class="col-12 mb-3">
+    <form class="d-flex" action="/admin/productos" method="get">
+      <input class="form-control me-2" type="search" placeholder="Buscar producto..." aria-label="Search" name="q"
+      {{#if q}} value="{{q}}" {{/if}}>
+      <button class="btn btn-secondary" type="submit">
+        <i class="fa fa-search" aria-hidden="true"></i>
+      </button>
+    </form>
+  </div>
+
+  <!-- Tabla de productos -->
+  <div class="row">
+    <div class="col">
+      <table class="table table-hover table-bordered shadow-sm">
+        <thead class="thead-dark">
+          <tr>
+            <th scope="col">ID</th>
+            <th scope="col">Nombre</th>
+            <th scope="col">Precio</th>
+            <th scope="col">Descripción</th>
+            <th scope="col">Imagen</th>
+            <th scope="col" class="text-center">Acciones</th>
+          </tr>
+        </thead>
+        <tbody>
+          {{#each productos}}
+          <tr>
+            <th scope="row">{{id}}</th>
+            <td>{{{nombre}}}</td>
+            <td>{{precio}}</td>
+            <td>{{{descripcion}}}</td>
+            <td>
+              {{#if imagen}}
+              <img src="/img/productos/{{imagen}}" alt="{{nombre}}"
+                style="width: 80px; height: auto; border-radius: 6px;">
+              {{else}}
+              <span class="text-muted">Sin imagen</span>
+              {{/if}}
+            </td>
+            <td class="text-center">
+              <a href="/admin/productos/modificar/{{id}}" class="btn btn-secondary btn-sm">
+                <i class="fa-solid fa-pen"></i>
+              </a>
+              <a href="/admin/productos/eliminar/{{id}}" class="btn btn-danger btn-sm">
+                <i class="fa-solid fa-trash"></i>
+              </a>
+            </td>
+          </tr>
+          {{/each}}
+        </tbody>
+      </table>
+      {{#if is_search}}
+      {{#unless novedades.lenght}}
+      No se encontraron resultados para <strong>{{q}}</strong>
+      {{/unless}}
+      {{/if}}
+    </div>
+  </div>
+</div>
