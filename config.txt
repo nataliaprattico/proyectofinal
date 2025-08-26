@@ -1,0 +1,5 @@
+JAWSDB_URL:     mysql://gkhx39t8gbkgcprh:fk79ow8aj1txa5en@wp433upk59nnhpoh.cbetxkdyhwsb.us-east-1.rds.amazonaws.com/i3sli7wxoq9xr6te
+DB name: i3sli7wxoq9xr6te 
+Host: wp433upk59nnhpoh.cbetxkdyhwsb.us-east-1.rds.amazonaws.com 
+Password: fk79ow8aj1txa5en 
+User: gkhx39t8gbkgcprh 
