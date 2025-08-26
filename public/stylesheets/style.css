@@ -157,9 +157,12 @@ h2 {
     box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
     font-family: 'Inter', sans-serif;
     color: #4a4a4a;
+    overflow: visible;
 }
 
 .premium-modal .modal-title {
+    height: 220px;
+    object-fit: cover;
     font-family: 'Orbitron', sans-serif;
     font-size: 1.6rem;
     font-weight: 600;
@@ -167,7 +170,12 @@ h2 {
 }
 
 .premium-modal .premium-text {
-  margin-top: -10px;   
+    margin-top: -12px !important;
+    position: relative;
+    transform: translateY(-2px);
+    font-size: 0.9rem;
+    line-height: 1.45;
+    margin-bottom: 0;
 }
 
 .premium-text {
@@ -503,7 +511,7 @@ body.admin-page {
 /* DISEÑO AGREGAR */
 
 .agregar-container {
-margin-bottom: 50px;
+    margin-bottom: 50px;
 }
 
 .titulo-agregar {
@@ -516,7 +524,7 @@ margin-bottom: 50px;
 /* DISEÑO MODIFICAR */
 
 .modificar-container {
-margin-bottom: 70px;
+    margin-bottom: 70px;
 }
 
 .titulo-modificar {
