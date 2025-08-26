@@ -443,7 +443,7 @@ body.admin-page {
     border-radius: 8px;
     overflow: hidden;
     width: 100%;
-    margin-bottom: 90px;
+    margin-bottom: 50px;
 }
 
 .productos-admin thead th {
@@ -498,6 +498,11 @@ body.admin-page {
 
 
 /* DISEÑO AGREGAR */
+
+.agregar-container {
+margin-bottom: 50px;
+}
+
 .titulo-agregar {
     font-family: 'Orbitron', sans-serif;
     font-size: 2rem;
@@ -506,6 +511,11 @@ body.admin-page {
 }
 
 /* DISEÑO MODIFICAR */
+
+.modificar-container {
+margin-bottom: 50px;
+}
+
 .titulo-modificar {
     font-family: 'Orbitron', sans-serif;
     font-size: 2rem;
