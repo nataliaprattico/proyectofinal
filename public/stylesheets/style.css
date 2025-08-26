@@ -166,6 +166,10 @@ h2 {
     color: #3b2f2f;
 }
 
+.premium-modal .premium-text {
+  margin-top: -10px;   
+}
+
 .premium-text {
     font-size: 0.8rem;
     line-height: 1.7;
