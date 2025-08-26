@@ -143,57 +143,54 @@
 
 <!-- Acá abre el modal -->
 <div class="modal fade" id="productoModal" tabindex="-1" aria-labelledby="productoModalLabel" aria-hidden="true">
-  <div class="modal-dialog modal-dialog-centered">
+  <div class="modal-dialog modal-dialog-centered modal-lg">
     <div class="modal-content premium-modal">
 
-      <!-- Cabecera -->
-      <div class="modal-header justify-content-center border-0">
-        <h5 class="modal-title text-center w-100" id="productoModalLabel">¿Por qué no vendemos online?</h5>
-      </div>
+      <div class="modal-body p-0">
+        <div class="row g-0">
 
-      <!-- CUERPO -->
-      <div class="modal-body p-2">
-
-        <!-- Carrusel -->
-        <div id="carouselExclusivo" class="carousel slide mb-2" data-bs-ride="carousel" data-bs-interval="3000">
-          <div class="carousel-inner">
-            <div class="carousel-item active">
-              <img src="/img/medicine-pharmaceutics-health-care-people-concept-female-pharmacist-taking-medications-from-shelf.jpg"
-                   class="d-block w-100 rounded shadow-sm" alt="">
-            </div>
-            <div class="carousel-item">
-              <img src="/img/medicine-pharmaceutics-health-care-people-concept-female-taking-medications-from-shelf-buyer.jpg"
-                   class="d-block w-100 rounded shadow-sm" alt="">
-            </div>
-            <div class="carousel-item">
-              <img src="/img/medicine-pharmaceutics-health-care-people-concept-female-pharmacist-advises-buyer.jpg"
-                   class="d-block w-100 rounded shadow-sm" alt="">
+          <!-- Columna izquierda: Carrusel -->
+          <div class="col-md-6">
+            <div id="carouselExclusivo" class="carousel slide h-100" data-bs-ride="carousel" data-bs-interval="3000">
+              <div class="carousel-inner h-100">
+                <div class="carousel-item active h-100">
+                  <img src="/img/medicine-pharmaceutics-health-care-people-concept-female-pharmacist-taking-medications-from-shelf.jpg"
+                       class="d-block w-100 h-100 object-fit-cover rounded-start">
+                </div>
+                <div class="carousel-item h-100">
+                  <img src="/img/medicine-pharmaceutics-health-care-people-concept-female-taking-medications-from-shelf-buyer.jpg"
+                       class="d-block w-100 h-100 object-fit-cover rounded-start">
+                </div>
+                <div class="carousel-item h-100">
+                  <img src="/img/medicine-pharmaceutics-health-care-people-concept-female-pharmacist-advises-buyer.jpg"
+                       class="d-block w-100 h-100 object-fit-cover rounded-start">
+                </div>
+              </div>
+              <button class="carousel-control-prev" type="button" data-bs-target="#carouselExclusivo" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+              </button>
+              <button class="carousel-control-next" type="button" data-bs-target="#carouselExclusivo" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+              </button>
             </div>
           </div>
 
-          <button class="carousel-control-prev" type="button" data-bs-target="#carouselExclusivo" data-bs-slide="prev">
-            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-            <span class="visually-hidden">Anterior</span>
-          </button>
-          <button class="carousel-control-next" type="button" data-bs-target="#carouselExclusivo" data-bs-slide="next">
-            <span class="carousel-control-next-icon" aria-hidden="true"></span>
-            <span class="visually-hidden">Siguiente</span>
-          </button>
+          <!-- Columna derecha: Texto -->
+          <div class="col-md-6 d-flex flex-column justify-content-center p-4">
+            <h5 class="modal-title text-center mb-3" id="productoModalLabel">¿Por qué no vendemos online?</h5>
+            <p class="premium-text text-center mb-4">
+              <strong>Conocé el stock completo en nuestro local</strong><br>
+              Creemos que tu experiencia vale más que una simple compra.
+              Cada piel es única, y queremos asegurarnos de que elijas el producto adecuado para ti.
+              Por eso, en nuestro local te atenderá personalmente una especialista,
+              ofreciéndote un servicio exclusivo y a medida.
+            </p>
+            <div class="text-center">
+              <button type="button" class="btn btn-cerrar" data-bs-dismiss="modal">Cerrar</button>
+            </div>
+          </div>
+
         </div>
-
-        <!-- TEXTO -->
-        <p class="premium-text text-center mb-0">
-          <strong>Conocé el stock completo en nuestro local</strong><br>
-          Creemos que tu experiencia vale más que una simple compra.
-          Cada piel es única, y queremos asegurarnos de que elijas el producto adecuado para ti.
-          Por eso, en nuestro local te atenderá personalmente una especialista, ofreciéndote un servicio exclusivo y a medida.
-        </p>
-
-      </div>
-
-      <!-- Footer con botón -->
-      <div class="modal-footer border-0 justify-content-center">
-        <button type="button" class="btn btn-cerrar" data-bs-dismiss="modal">Cerrar</button>
       </div>
 
     </div>
